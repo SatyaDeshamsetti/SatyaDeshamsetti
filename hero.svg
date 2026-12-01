@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 258" width="760" height="258" role="img" aria-labelledby="title">
+<title id="title">Satya Deshamsetti — developer portfolio</title>
+<style>@media(prefers-reduced-motion:reduce){.motion{display:none}} @media(prefers-reduced-motion:no-preference){.still{display:none}}</style>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#080e1c"/><stop offset=".62" stop-color="#141436"/><stop offset="1" stop-color="#29133c"/></linearGradient>
+ <linearGradient id="accent"><stop stop-color="#65edff"/><stop offset=".52" stop-color="#8993ff"/><stop offset="1" stop-color="#f0a0ea"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#8e60ff" stop-opacity=".4"/><stop offset="1" stop-color="#8e60ff" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#b4acff" stroke-opacity=".11"/></pattern>
+ <clipPath id="frame"><rect width="760" height="258" rx="22"/></clipPath>
+ <clipPath id="r0"><rect x="43" y="132" width="0" height="42"><animate attributeName="width" values="0;0;351;351;0;0" keyTimes="0;0.002;0.08;0.2;0.244;1" dur="12s" calcMode="linear" repeatCount="indefinite"/></rect></clipPath>
+ <clipPath id="r1"><rect x="43" y="132" width="0" height="42"><animate attributeName="width" values="0;0;234;234;0;0" keyTimes="0;0.252;0.33;0.45;0.494;1" dur="12s" calcMode="linear" repeatCount="indefinite"/></rect></clipPath>
+ <clipPath id="r2"><rect x="43" y="132" width="0" height="42"><animate attributeName="width" values="0;0;221;221;0;0" keyTimes="0;0.502;0.58;0.7;0.744;1" dur="12s" calcMode="linear" repeatCount="indefinite"/></rect></clipPath>
+ <clipPath id="r3"><rect x="43" y="132" width="0" height="42"><animate attributeName="width" values="0;0;325;325;0;0" keyTimes="0;0.752;0.83;0.95;0.994;1" dur="12s" calcMode="linear" repeatCount="indefinite"/></rect></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<path fill="url(#bg)" d="M0 0h760v258H0z"/>
+<path fill="url(#grid)" d="M488 0h272v258H488z"/>
+<ellipse cx="643" cy="106" rx="232" ry="155" fill="url(#glow)"/>
+<g fill="none" stroke="url(#accent)">
+ <circle cx="648" cy="125" r="76" opacity=".55"/>
+ <circle cx="648" cy="125" r="58" opacity=".36" stroke-dasharray="3 6"/>
+ <path d="M603 162l45-88 45 88z M603 162l45-24 45 24 M648 74v64" opacity=".76"/>
+ <g class="motion"><circle cx="648" cy="49" r="4" fill="#6ceeff"><animateTransform attributeName="transform" type="rotate" from="0 648 125" to="360 648 125" dur="9s" repeatCount="indefinite"/></circle></g>
+ <path d="M0 229C164 198 286 271 453 222S629 216 760 188" opacity=".72"/>
+ <path d="M0 244C196 199 296 279 461 235S643 231 760 207" opacity=".32"/>
+</g>
+<g fill="#e2dcff" opacity=".78" font-family="monospace" font-size="18"><text x="554" y="48">&lt;/&gt;</text><text x="706" y="173">{ }</text></g>
+<text x="43" y="63" fill="#84ecff" font-family="monospace" font-size="17" letter-spacing="3">DEVELOPER PORTFOLIO</text>
+<text x="40" y="122" fill="#f6f5ff" font-family="system-ui, sans-serif" font-weight="700" font-size="49">Satya Deshamsetti</text>
+<g font-family="monospace" font-size="21" fill="#c6bcff">
+ <text class="still" x="43" y="160">Python Full Stack Developer</text>
+ <g class="motion"><text x="43" y="160" clip-path="url(#r0)">Python Full Stack Developer</text><text x="43" y="160" clip-path="url(#r1)">Software Developer</text><text x="43" y="160" clip-path="url(#r2)">Backend Developer</text><text x="43" y="160" clip-path="url(#r3)">Web Application Developer</text></g>
+</g>
+</g>
+<rect x=".5" y=".5" width="759" height="257" rx="21.5" fill="none" stroke="#7c79d4" stroke-opacity=".5"/>
+</svg>
