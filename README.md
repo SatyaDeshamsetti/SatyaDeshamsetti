@@ -1,51 +1,28 @@
-![Satya Deshamsetti — Python full stack, backend, and web application development](hero.svg)
+# Hi, I’m Satya Deshamsetti 👋
 
-[About](#about) · [Technology](#technology) · [Featured projects](#featured-projects) · [GitHub activity](#github-activity)
+**Python full stack developer · Backend and web applications**
 
-## About
+I’m a 2025 MCA graduate with Python full stack training and experience at HNW Technologies. I’m building practical applications and developing my skills in backend engineering and applied machine learning.
 
-Hi, I’m **Satya Deshamsetti**. I completed my MCA in 2025 and trained in Python full stack development. My background includes experience at HNW Technologies. I’m building practical software projects while developing my skills in Python, backend engineering, and web application development.
+<img src="hero.svg" width="560" alt="Satya Deshamsetti’s animated developer banner">
 
-## Technology
+[Projects](#featured-projects) · [GitHub activity](#github-activity) · [All public repositories](https://github.com/SatyaDeshamsetti?tab=repositories)
 
-| Focus | Technologies |
-| --- | --- |
-| Python development | Python, Flask |
-| Web projects | JavaScript, TypeScript, React, Next.js, CSS |
-| Project infrastructure | Node.js, Supabase, Git, GitHub |
-| Machine learning projects | VGG16, self-supervised learning |
+### Tech stack
 
-![Animated gradient divider](wave.svg)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-745D10?style=flat-square&logo=javascript&logoColor=white) ![React](https://img.shields.io/badge/React-176779?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-282837?style=flat-square&logo=nextdotjs&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-674C91?style=flat-square&logo=flask&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-22634F?style=flat-square&logo=supabase&logoColor=white) ![Git](https://img.shields.io/badge/Git-A73D31?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-41475C?style=flat-square&logo=github&logoColor=white)
 
-## Featured projects
+### Featured projects
 
-### School Transport Management System
+- **[School Transport Management System](https://github.com/SatyaDeshamsetti/School_Transport_Project)** · Next.js, React, TypeScript, and Supabase. Administrator and driver areas, a parent dashboard, and transport API routes.
+- **[3rill for 2’s Dating Application](https://github.com/SatyaDeshamsetti/Dating_App)** · A JavaScript application with separate frontend and backend modules.
+- **[Anomalous Sound Detection](https://github.com/SatyaDeshamsetti/SELF--SUPERVISED-LEARNING-FOR-ANOMALOUS-SOUND-DETECTION-USING-DEEP-LEARNING-)** · A self-supervised deep learning project for identifying unusual sounds.
+- **[Lung Disease Prediction](https://github.com/SatyaDeshamsetti/Flask-Based-Lung-Disease-Prediction-System-Using-VGG16)** · A research application using Flask and VGG16.
 
-[![School Transport Management System — open repository](project-1.svg)](https://github.com/SatyaDeshamsetti/School_Transport_Project)
+### GitHub activity
 
-**Next.js · React · TypeScript · Supabase.** A school transport portal with an administrator area, driver pages, a parent dashboard, and transport API routes.
+[![GitHub contribution streak for SatyaDeshamsetti](https://streak-stats.demolab.com?user=SatyaDeshamsetti&theme=github-dark-blue&hide_border=true)](https://github.com/SatyaDeshamsetti#js-contribution-activity)
 
-### 3rill for 2’s Dating Application
+[Contribution calendar and recent activity](https://github.com/SatyaDeshamsetti#js-contribution-activity) · [Repositories and language breakdowns](https://github.com/SatyaDeshamsetti?tab=repositories)
 
-[![3rill for 2’s Dating Application — open repository](project-2.svg)](https://github.com/SatyaDeshamsetti/Dating_App)
-
-**JavaScript.** A dating application with a separate frontend and backend. The backend organizes routes, controllers, models, and middleware into separate modules.
-
-### Self-Supervised Learning for Anomalous Sound Detection
-
-[![Self-Supervised Learning for Anomalous Sound Detection — open repository](project-3.svg)](https://github.com/SatyaDeshamsetti/SELF--SUPERVISED-LEARNING-FOR-ANOMALOUS-SOUND-DETECTION-USING-DEEP-LEARNING-)
-
-A deep learning project exploring self-supervised learning for detecting anomalous sounds.
-
-### Lung Disease Prediction Web Application
-
-[![Lung Disease Prediction Web Application — open repository](project-4.svg)](https://github.com/SatyaDeshamsetti/Flask-Based-Lung-Disease-Prediction-System-Using-VGG16)
-
-**Flask · VGG16.** A research project pairing a Flask web interface with a VGG16 model for lung disease prediction.
-
-## GitHub activity
-
-[Contribution calendar and recent activity](https://github.com/SatyaDeshamsetti#js-contribution-activity) · [Repository statistics and language breakdowns](https://github.com/SatyaDeshamsetti?tab=repositories)
-
-![Animated gradient footer](wave.svg)
-
+<img src="wave.svg" width="560" alt="">
